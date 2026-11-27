@@ -2,7 +2,7 @@
 
 
 
-<img src="D:\Projects\rwu-sec\rwulogo.svg" alt="rwulogo" width=50% style="float: right; margin: 10px 10px 0px 40px;"/>Welcome to the GitHub organization of **IT Security and Network Technology** (*Professur für IT-Sicherheit und Netzwerktechnologien*) at **Ravensburg-Weingarten University of Applied Sciences (RWU)**; **Prof. Dr. rer. nat. Stephan Kleber**.
+<img src="rwulogo.svg" alt="rwulogo" width=50% align=right style="float: right; margin: 10px 10px 0px 40px;"/>Welcome to the GitHub organization of **IT Security and Network Technology** (*Professur für IT-Sicherheit und Netzwerktechnologien*) at **Ravensburg-Weingarten University of Applied Sciences (RWU)**; **Prof. Dr. rer. nat. Stephan Kleber**.
 
 This organization hosts open-source research artifacts, educational lab environments, protocol analysis tools, and academic templates developed within the **Faculty of Electrical Engineering and Computer Science**.
 
