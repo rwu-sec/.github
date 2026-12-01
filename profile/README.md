@@ -26,8 +26,8 @@ Repositories supporting hands-on active learning across Bachelor's and Master's 
 
 | Course | Level | Semester | Focus Areas & Lab Artifacts |
 | :--- | :--- | :--- | :--- |
-| **Machine Learning Security (MLS)** | Master | Winter | [RP2 Physical Adversarial Attacks](https://github.com/rwu-sec/rp2-physical-attack-lab)<br>[Lₚ Norms & Adversarial Imperceptibility](https://github.com/rwu-sec/mls-lab_lp-norms) |
-| **Internet / Netzwerke** | Bachelor | Winter/Summer | TCP congestion/flow control visualizations |
+| **Machine Learning Security (MLS)** | Master | Winter | [RP2 Physical Adversarial Attacks](https://github.com/rwu-sec/rp2-physical-attack-lab)<br>[Lₚ Norms & Adversarial Imperceptibility](https://github.com/rwu-sec/mls-lab_lp-norms)<br />[One Pixel Attack implementation/showcase (Dependency update)](https://github.com/rwu-sec/one-pixel-attack-keras) |
+| **Internet / Netzwerke** | Bachelor | Winter/Summer | [GNS3 Network Client Appliance](https://github.com/skleber/gns3-netclient)<br />TCP congestion/flow control visualizations |
 
 ---
 
